@@ -19,6 +19,9 @@ Owner: Samuel Choi ([@Samchoi0205](https://github.com/Samchoi0205)).
   - I write the core logic I'll be interviewed on: the hand labels, the similarity
     function, union-find, the precision/recall/F1 metrics, and the threshold choice.
     Claude writes tests and reviews this code but doesn't write it.
+- From Dec 18, 2026 we pair in VS Code and I write more of the code myself, plumbing
+  included where practical. For each step: explain what it does and why first, let me type
+  it, then review what I wrote. Don't make changes before explaining them.
 - Session workflow, memory files and current progress: `docs/CLAUDE_WORKFLOW.md`,
   `docs/project_state.md`, `docs/decisions.md`, `docs/concepts.md`, `docs/lessons.md`
   (local only, gitignored). Read `project_state.md` at the start of a task.
