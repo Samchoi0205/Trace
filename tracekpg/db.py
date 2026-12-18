@@ -109,3 +109,62 @@ def drop_mentions_index(conn):
 def explain_mentions_query(conn, document_id):
     rows = conn.execute("EXPLAIN QUERY PLAN " + MENTIONS_FOR_DOCUMENT_SQL, (document_id,)).fetchall()
     return " | ".join(row["detail"] for row in rows)
+
+
+def count_mentions(conn):
+    return conn.execute("SELECT COUNT(*) FROM mentions").fetchone()[0]
+
+
+def get_all_document_ids(conn):
+    return [row["id"] for row in conn.execute("SELECT id FROM documents ORDER BY id").fetchall()]
+
+
+# a random sample for checking extraction quality by hand (Day 6).
+def get_random_mentions(conn, n):
+    rows = conn.execute(
+        """
+        SELECT mentions.id, mentions.surface_text, mentions.entity_type, mentions.char_offset, documents.title
+        FROM mentions
+        JOIN documents ON documents.id = mentions.document_id
+        ORDER BY RANDOM()
+        LIMIT ?
+        """,
+        (n,),
+    ).fetchall()
+    return [dict(row) for row in rows]
+
+
+# --- facts ---
+
+# returns the new fact's id. subject_mention_id must be a mention in the same document.
+def insert_fact(conn, document_id, subject_mention_id, predicate, object_text):
+    cur = conn.execute(
+        "INSERT INTO facts (document_id, subject_mention_id, predicate, object_text) VALUES (?, ?, ?, ?)",
+        (document_id, subject_mention_id, predicate, object_text),
+    )
+    return cur.lastrowid
+
+
+def get_facts_for_document(conn, document_id):
+    rows = conn.execute(
+        """
+        SELECT facts.id, mentions.surface_text AS subject, facts.predicate, facts.object_text
+        FROM facts
+        JOIN mentions ON mentions.id = facts.subject_mention_id
+        WHERE facts.document_id = ?
+        ORDER BY facts.id
+        """,
+        (document_id,),
+    ).fetchall()
+    return [dict(row) for row in rows]
+
+
+def count_facts(conn):
+    return conn.execute("SELECT COUNT(*) FROM facts").fetchone()[0]
+
+
+# removes one document's extraction so it can be re-run without duplicates. Facts go first:
+# they point at mentions, so deleting the mentions first would break the foreign key.
+def delete_extraction_for_document(conn, document_id):
+    conn.execute("DELETE FROM facts WHERE document_id = ?", (document_id,))
+    conn.execute("DELETE FROM mentions WHERE document_id = ?", (document_id,))

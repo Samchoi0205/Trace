@@ -1,5 +1,4 @@
 DATA_DIR = "data/raw"
-MODEL_NAME = "placeholder-name"
 DB_FILENAME = "data/trace.db"
 USER_AGENT = "Trace/1.0/samuel.ca825@gmail.com"
 REQUEST_DELAY_SECONDS = 0.5
@@ -10,3 +9,15 @@ SEARCH_RESULT_LIMIT = 20
 BENCHMARK_MENTION_COUNTS = [10000, 100000]
 BENCHMARK_MENTIONS_PER_DOCUMENT = 50
 BENCHMARK_REPEATS = 500
+
+# --- Day 5: LLM extraction ---
+MODEL_NAME = "claude-opus-5-5"
+# Opus 5.5 always thinks; effort sets how much. Pulling names out of text is simple, so low.
+EXTRACTION_EFFORT = "low"
+# long articles (Palantir is ~80k characters) produce long entity lists.
+EXTRACTION_MAX_TOKENS = 32000
+CACHE_DIR = "data/cache"
+# bump this whenever the prompt changes, so answers to the old prompt aren't mixed with new ones.
+PROMPT_VERSION = "v1"
+ENTITY_TYPES = ["person", "org", "place"]
+EXTRACT_LOG_FILE = "data/extract_errors.log"

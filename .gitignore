@@ -225,3 +225,4 @@ data/*.db
 docs/
 reports/
 CLAUDE.local.md
+.DS_Store
