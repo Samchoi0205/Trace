@@ -11,8 +11,9 @@ BENCHMARK_MENTIONS_PER_DOCUMENT = 50
 BENCHMARK_REPEATS = 500
 
 # --- Day 5: LLM extraction ---
+# the one model used for extraction (and later checks). Change it here, nowhere else.
 MODEL_NAME = "claude-opus-5-5"
-# Opus 5.5 always thinks; effort sets how much. Pulling names out of text is simple, so low.
+# how much the model thinks before answering. Pulling names out of text is simple, so low.
 EXTRACTION_EFFORT = "low"
 # long articles (Palantir is ~80k characters) produce long entity lists.
 EXTRACTION_MAX_TOKENS = 32000

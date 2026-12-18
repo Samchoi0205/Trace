@@ -85,9 +85,10 @@ def log_failure(message):
         f.write(f"{datetime.now().isoformat()} {message}\n")
 
 
-# one file per document per prompt version, e.g. data/cache/v1/42.json.
-def cache_path(document_id, cache_dir=CACHE_DIR, prompt_version=PROMPT_VERSION):
-    return Path(cache_dir) / prompt_version / f"{document_id}.json"
+# one file per document per model per prompt version, e.g. data/cache/claude-sonnet-5-5/v1/42.json.
+# a different model or prompt gives different answers, so each combination gets its own folder.
+def cache_path(document_id, cache_dir=CACHE_DIR, model=MODEL_NAME, prompt_version=PROMPT_VERSION):
+    return Path(cache_dir) / model / prompt_version / f"{document_id}.json"
 
 
 # the one place the program talks to the model. Returns (raw text, unparsed; token usage, for cost tracking).

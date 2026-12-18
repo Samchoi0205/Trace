@@ -78,7 +78,7 @@ def test_malformed_answer_is_logged_not_fatal(tmp_path, fake_model):
     assert extract.extract_document(conn, None, 1, cache_dir=tmp_path / "cache") is False
     assert db.count_mentions(conn) == 0
     # the bad answer is still cached on disk, so it can be inspected later
-    assert (tmp_path / "cache" / extract.PROMPT_VERSION / "1.json").exists()
+    assert extract.cache_path(1, tmp_path / "cache").exists()
 
 
 def test_answer_missing_lists_is_rejected():
