@@ -14,12 +14,28 @@ Owner: Samuel Choi ([@Samchoi0205](https://github.com/Samchoi0205)).
 ## 1. How to work with me
 
 ### Who writes the code
-- I write the implementation myself. Use Claude Code to review, debug and explain.
-  Don't write features for me unless I explicitly ask you to.
+- Hybrid split (agreed Dec 17, 2026, to finish by Dec 21):
+  - Claude builds the plumbing and explains each piece: extraction, the API, Docker, CI.
+  - I write the core logic I'll be interviewed on: the hand labels, the similarity
+    function, union-find, the precision/recall/F1 metrics, and the threshold choice.
+    Claude writes tests and reviews this code but doesn't write it.
+- Session workflow, memory files and current progress: `docs/CLAUDE_WORKFLOW.md`,
+  `docs/project_state.md`, `docs/decisions.md`, `docs/concepts.md`, `docs/lessons.md`
+  (local only, gitignored). Read `project_state.md` at the start of a task.
 - When I ask you to find or fix a bug: explain what's wrong and why before proposing a
   fix. Don't fix it silently.
 - When I ask for a review: point out problems. Don't rewrite the file.
 - Don't refactor or "improve" code beyond what I asked about.
+
+### Git
+- Never commit or push. I make every commit and push myself.
+- Tell me when it's a good time to commit (a feature works and its tests pass), and say
+  which files to include and suggest a commit message.
+- Suggest a commit right after each task is finished, the way a developer normally commits:
+  one small, focused commit per task (e.g. "add fact queries to db.py", then "add
+  extraction cache"). Never batch a whole day or the whole pipeline into one commit.
+- Suggested commit messages never include a Co-Authored-By trailer, a session line, or any
+  mention of Claude or AI. Keep Claude out of git history.
 
 ### How to explain
 - For every step you suggest and every bug you fix, explain what it means, what the
@@ -77,35 +93,9 @@ Rule: Days 7, 8 and 9 are never rushed, whatever the deadline.
 
 ---
 
-## 4. Progress (as of the last commit, Oct 14, 2026)
+## 4. Progress
 
-Last commit: `5b93d7f`, "Add query functions, mentions index, and index benchmark"
-
-**Days 1–4 done**
-- `config.py`: all settings (paths, user agent, request delay, search limit, benchmark sizes)
-- `fetch.py`: `fetch_article()` (idempotent, skips already-saved files, handles network
-  errors and missing titles), `fetch_companies()` (category members, `ns == 0` filter),
-  `log_failure()`
-- `schema.sql`: the four tables with foreign keys, plus index `idx_mentions_doc` on
-  `mentions(document_id)`
-- `db.py` (SQLite): connection with `sqlite3.Row` and foreign keys turned on,
-  `init_db`, document insert/get/count/keyword search, mention insert (single and
-  batch), mentions by document, mentions joined to document titles,
-  create/drop/explain index
-- `load.py`: `load_documents()` loads fetched files into the database
-- `benchmark_index.py`: times mention lookups with and without the index, at 10k and 100k mentions
-- Tests: `tests/test_db.py`, `tests/test_fetch.py`
-
-**Not started**
-- `extract.py`: empty (Days 5–6)
-- `resolve.py`: empty (Days 7–9)
-- Hand-labeled evaluation set: doesn't exist yet
-- FastAPI, RAG answers with citations: not started (Days 10–11)
-- Docker, CI workflow, PostgreSQL: not started. The database is SQLite.
-- `MODEL_NAME` in `config.py` is still a placeholder
-
-**Next step:** Day 5, LLM extraction in `extract.py`.
-
+Current, verified progress lives in `docs/project_state.md` (local). Update it there, not here.
 
 ---
 
