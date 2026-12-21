@@ -134,6 +134,20 @@ def get_random_mentions(conn, n):
     return [dict(row) for row in rows]
 
 
+# every mention with what the Day 7 pair sampler needs; ordered by id so sampling with a seed is repeatable.
+def get_mentions_for_sampling(conn):
+    rows = conn.execute(
+        """
+        SELECT mentions.id, mentions.document_id, mentions.surface_text, mentions.entity_type,
+               mentions.char_offset, documents.title
+        FROM mentions
+        JOIN documents ON documents.id = mentions.document_id
+        ORDER BY mentions.id
+        """
+    ).fetchall()
+    return [dict(row) for row in rows]
+
+
 # --- facts ---
 
 # returns the new fact's id. subject_mention_id must be a mention in the same document.

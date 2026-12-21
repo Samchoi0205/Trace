@@ -22,3 +22,20 @@ CACHE_DIR = "data/cache"
 PROMPT_VERSION = "v1"
 ENTITY_TYPES = ["person", "org", "place"]
 EXTRACT_LOG_FILE = "data/extract_errors.log"
+
+# --- Day 7: labeled mention pairs ---
+LABEL_PAIRS_FILE = "data/labels/pairs.csv"
+# fixed seed so re-running the sampler picks the same pairs.
+PAIR_SAMPLE_SEED = 7
+# how many pairs come from each group (stratum).
+PAIRS_SHARED_WORD = 90   # same type and share a meaningful word: look-alikes
+PAIRS_SAME_DOCUMENT = 30 # same type, same article: aliases with no word in common (AV / AeroVironment)
+PAIRS_RANDOM = 30        # same type, anywhere: easy "different" pairs
+# characters of article text shown on each side of a mention, so the labeler can tell which "Stephens" it is.
+LABEL_CONTEXT_CHARS = 60
+# words too common to count as "sharing a word" (lowercase).
+PAIR_STOPWORDS = {
+    "the", "of", "and", "for", "a", "an", "in", "on", "at", "to", "de",
+    "inc", "co", "corp", "corporation", "company", "llc", "ltd", "plc", "group",
+    "us", "u", "s", "united", "states", "national", "international",
+}
