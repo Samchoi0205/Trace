@@ -38,12 +38,28 @@ def confusion_counts(gold, predicted):
     fp: gold False, predicted True    (wrongly merged)
     fn: gold True,  predicted False   (missed a real match)
     """
-    raise NotImplementedError("Day 7: write confusion_counts")
+    tp = fp = fn = 0
+    for pair_id, truth in gold.items():
+        guess = predicted.get(pair_id, False)
+        if truth and guess:
+            tp += 1
+        elif guess and not truth:
+            fp += 1
+        elif truth and not guess:
+            fn += 1
+    return tp, fp, fn
+    
 
 
 def precision_recall_f1(gold, predicted):
     """Return (precision, recall, f1) as floats. Any 0/0 counts as 0.0 instead of crashing."""
-    raise NotImplementedError("Day 7: write precision_recall_f1")
+    tp, fp, fn = confusion_counts(gold, predicted)
+
+    precision = tp / (tp + fp) if (tp + fp) > 0 else 0.0 
+    recall = tp / (tp + fn) if (tp + fn) > 0 else 0.0 
+    f1 = 2 * ((precision * recall) / (precision + recall)) if (precision * recall) > 0 else 0.0
+
+    return precision, recall, f1 
 
 
 # --- a baseline matcher, so there is something to score before Day 8 ---
@@ -52,7 +68,15 @@ def predict_contains(pairs):
     """{pair_id: True/False}: True when one name, lowercased, appears inside the other.
     "Detroit" / "Detroit, Michigan" -> True. "FBI" / "Federal Bureau of Investigation" -> False.
     """
-    raise NotImplementedError("Day 7: write predict_contains")
+    predicted = {}
+    for pair_id, row in pairs.items(): 
+        a = row["a_text"].lower()
+        b = row["b_text"].lower()
+        predicted[pair_id] = a in b or b in a 
+    return predicted
+
+        
+    
 
 
 def main():
