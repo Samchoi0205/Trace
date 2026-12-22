@@ -1,0 +1,151 @@
+pair_id,model_label,model_reason
+1,0,Different entities: General Motors of Canada Limited vs DD-Scientific Limited.
+2,0,Different entities: Massachusetts Institute of Technology vs American Petroleum Institute.
+3,1,US Army and United States Army are the same service.
+4,0,Different entities: Rock River vs Standing Rock.
+5,0,Different entities: Oliver Hazard Payne vs Herbert Hoover.
+6,0,"Different entities: Cape Canaveral, Florida vs Ocala, Florida."
+7,1,"Both contexts name Eric Schmidt, so bare Schmidt refers to him."
+8,0,"Different entities: Raytheon Intelligence, Information and Services vs Freedom Information Systems, Inc.."
+9,1,"San Jose and San Jose, California are the same city."
+10,0,Different entities: Mike Gallagher vs Denny Slagle.
+11,0,Different entities: Hughes Space and Communications Group vs Lockheed Martin Space Electronics & Communications.
+12,0,"Different entities: Detroit vs Detroit, Michigan."
+13,1,"DESE is the short form of DESE Research, Inc. in the same article."
+14,0,Different entities: Esterline Corporation vs KSSL.
+15,0,Different entities: United States Department of Defense vs Polaris Alpha.
+16,1,Harris and Harris Corporation are the same company (Rivada partner).
+17,1,Growler is the shortened name of Growler Manufacturing and Engineering (formerly American Growler).
+18,0,Different entities: Lewis Nixon vs Lewis B. Campbell.
+19,1,Fairchild Dornier Aviation is the bankrupt company referred to as Fairchild Dornier; same article.
+20,0,Honeywell Technologies and NASA are different organizations.
+21,0,"Different entities: L-3 communications, Electron Technologies, Inc. vs Infrastructure Defense Technologies."
+22,0,"Different entities: West Hartford, Connecticut vs Kitchener, Ontario."
+23,0,Textron AirLand is a joint venture/unit of Textron.
+24,0,Different entities: Charles Deere Wiman vs S. C. Hooper.
+25,0,Different entities: Industrial Defender Inc. vs New American Industrial Alliance.
+26,0,Different entities: David Glazer vs Peter Orszag.
+27,0,Different entities: Triumph Air Repair vs U.S. Air Force.
+28,0,Different entities: Standard Pressed Steel vs Rocky Mountain Steel.
+29,0,Different entities: Chicago vs Salt Lake City.
+30,0,Different entities: Cornell Aeronautical Laboratories vs Ryan Aeronautical.
+31,0,Different places.
+32,0,Different entities: Oregon Saw Chain vs Milan Supply Chain Solutions.
+33,0,Different entities: Dave R. Alexander vs R. S. McLaughlin.
+34,0,Different entities: Amelia Earhart vs Donald Trump.
+35,0,Different entities: Newport News Shipbuilding vs Defense News.
+36,0,Different entities: Richard and Carol Hain vs Albert Butz.
+37,0,Different entities: Rolls-Royce vs Sony Pictures.
+38,0,Different places: air base and a city.
+39,1,CSRA and CSRA Inc. are the same company.
+40,1,William Paley and William S. Paley are both the CBS president.
+41,0,Different entities: United Technologies Corporation vs Telephonics Corporation.
+42,0,"Different entities: Cape Canaveral, Florida vs Odon, Indiana."
+43,0,"Different entities: Whitney, Bradley and Brown, Inc. vs United States intelligence community."
+44,0,Different entities: Howard Hughes vs Walter May.
+45,0,Different entities: Pascagoula River vs North Vancouver.
+46,1,"Star, North Carolina and Star NC are the same town."
+47,0,Different entities: Aaron Tilley vs Aaron Barr.
+48,0,"Different entities: Kenosha, Wisconsin vs Oshkosh, Wisconsin."
+49,0,Different entities: Airbus vs Berkshire Hathaway.
+50,0,Different entities: Illinois vs Chatsworth.
+51,0,Raytheon BBN is a subsidiary of Raytheon Company.
+52,0,Different entities: Space and Naval Warfare Systems Command vs US Navy.
+53,0,Different entities: North Vancouver vs North Carolina.
+54,1,"San Diego and San Diego, California are the same city."
+55,0,Different entities: Brooklyn vs Kentwood.
+56,0,Different entities: Australia vs United States.
+57,0,Different entities: Fiat vs Finmeccanica.
+58,1,The Boeing Company and Boeing are the same company.
+59,0,"Different entities: Lake Forest, California vs United States."
+60,0,Different entities: Thomas Boklund vs William G. Gilmore.
+61,0,Different entities: Engine Alliance vs ems-Alliance.
+62,0,Different entities: Anton Flettner vs Charles Kaman.
+63,1,FBI is the abbreviation of the Federal Bureau of Investigation.
+64,0,"Different entities: Newcomen Society in North America vs Dodge, Day & Zimmermann."
+65,0,Different entities: NASA vs VT Services Inc.
+66,0,Oshkosh Specialty Vehicles is a subsidiary of Oshkosh Corp.
+67,0,"Different entities: Palm Bay, Florida vs Jacksonville, Florida."
+68,0,USA is a country; Maryland is a state inside it.
+69,0,Different entities: George Vinton vs George Kurtz.
+70,0,"Different entities: Adroit Systems, Inc. vs Naval Air Systems Command."
+71,0,Different entities: Romania vs Brazil.
+72,0,Different entities: Airbus Helicopters vs MD Helicopters.
+73,0,Colorado is a state; Denver is a city inside it.
+74,0,Different entities: Fred Waring vs Fred Terman.
+75,0,Different entities: Spezialtechnik Dresden GmbH vs Rivada Space Networks GmbH.
+76,0,Different entities: Latin America vs North America.
+77,0,Different entities: David Leighton vs David C. Wajsgras.
+78,0,Arizona is a state; Gilbert is a town inside it.
+79,0,Different entities: International Association of Machinists and Aerospace Workers vs Sheet Metal Workers' International Association.
+80,0,General Dynamics Land Systems is a company; the US Army is a customer.
+81,0,Different Rolls-Royce subsidiaries.
+82,0,Different entities: Department of Homeland Security vs Department of Defense.
+83,0,"Martin Company is a predecessor, not Lockheed Martin."
+84,1,"Kramer is Ronald J. Kramer, Griffon CEO, i.e. Ron Kramer."
+85,0,Different entities: Ralph M. Parsons Foundation vs Linux Foundation.
+86,0,Different entities: Global Tactical Systems vs LTV Electro Systems.
+87,0,Different entities: Bantam vs Bell Textron.
+88,0,Different entities: Pat Roche vs William Paley.
+89,0,Different entities: Federal Law Enforcement Training Center vs United States Secret Service.
+90,0,Different entities: Misner vs Jim McFarland.
+91,0,"Different entities: Sizewell C vs Washington, D.C.."
+92,0,Different entities: Beontra AG vs Heinrich Lanz AG.
+93,0,Different entities: Drug Enforcement Administration vs NASDAQ.
+94,0,Different entities: Boeing Global Services vs Global Combat Systems Vehicles.
+95,0,US Army and the Army Corps of Engineers are different organizations.
+96,1,"Annapolis and Annapolis, Md. are the same city."
+97,0,Cubic Defence New Zealand is a subsidiary of Cubic Corporation.
+98,1,"Same article names Brandon Tseng's brother Ryan Tseng, so Ryan is him."
+99,0,Different entities: Teri List vs Barack Obama.
+100,0,Different entities: British Aerospace vs Honeywell Aerospace Technologies.
+101,0,Different entities: Mission Support and Modernization vs Lockheed Martin Rotary and Mission Systems.
+102,0,"Different entities: Grenada vs Long Island City, New York."
+103,0,Different entities: White Sands Missile Range vs Alabama.
+104,1,Both are the U.S. Department of Homeland Security.
+105,0,Different entities: Submarine Boat Corporation vs General Dynamics Electric Boat.
+106,0,"Esterline-Angus Company is a predecessor/subsidiary, not Esterline Technologies Corporation itself."
+107,?,Clopay Corporation (acquired 1986) vs Clopay as current subsidiary brand; unclear if the same legal entity.
+108,0,Different entities: Wally Feurzeig vs Sheldon Boilen.
+109,0,Different places.
+110,0,Different entities: Elliot Ackerman vs Jill R. Aitoro.
+111,0,Different entities: European Space Agency vs Space Services Inc. of America.
+112,0,Different entities: Brazil vs Kyiv.
+113,0,Different entities: Florida State University vs New York State National Guard.
+114,0,Different entities: Ron Kramer vs Donald Trump.
+115,1,"Bath Ironworks (BIW) in context is the same shipyard as Bath Iron Works, a spelling variant."
+116,0,Different entities: Vought Aircraft Companies vs Orion Steel Companies.
+117,0,Menlo Park and CA are different places (city vs state abbreviation).
+118,0,Different entities: Allen Adham vs Ernie Allen.
+119,0,Different entities: Science Applications International Corporation vs Systems Research and Applications Corporation.
+120,0,Different entities: Lockheed Martin Corporation vs Moog Inc..
+121,0,GSA FEDSIM is a sub-organization of GSA.
+122,0,Different entities: Elliott Management vs Aerosonde Pty Ltd..
+123,0,Different entities: US Navy vs Portsmouth Navy Yard.
+124,0,Different entities: Earl Lewis vs Earl W. McDaniel.
+125,0,Different entities: Los Angeles Business Journal vs Wisconsin Business.
+126,0,"Lockheed Missiles & Space Division is a division of Lockheed, a different entity."
+127,0,Massachusetts is a state; Burlington is a town inside it.
+128,0,Different entities: OSCMAR International Limited vs Kolster-Brandes Limited.
+129,0,"Different entities: Renton, Washington vs Washington, D.C.."
+130,0,Different entities: Robert Tate vs Jim Chalmers.
+131,0,Different entities: Changzhou vs Sri Lanka.
+132,0,Honeywell Bull is a separate joint venture company from Honeywell International.
+133,0,Different entities: Atlas Holdings vs Colorado Fuel and Iron Company.
+134,0,Aerojet Rocketdyne is the merged company; Rocketdyne was a separate predecessor business under Boeing.
+135,0,Different entities: Dick Battin vs John Lawrence Burns.
+136,0,Different entities: Todd B. Loftis vs Louis W. Menk.
+137,0,Reno is the city; Reno Stead Airport is a place inside it.
+138,0,Different entities: Team Air Launch vs United Launch Alliance.
+139,0,Different entities: Scott Baker vs Scott C. Donnelly.
+140,0,Different entities: Global Electric Motorcars vs Bunge Global.
+141,0,Different entities: Richard Rosenthal vs Richard C. Gerstenberg.
+142,0,Different entities: Computer Sciences Corporation vs Dynetics.
+143,0,"Different entities: Springfield, Ohio vs Puget Sound region, Washington."
+144,0,"Different entities: DRS Technologies, Inc. vs GM Diesel."
+145,0,Different organizations.
+146,0,Different entities: William F. Miller vs William Boeing.
+147,0,"Different entities: East Moline, Illinois vs Lincoln, Nebraska."
+148,0,Different entities: Sandia National Laboratories vs HRL Laboratories.
+149,0,"Different entities: Colt's Manufacturing Company, Inc. vs Manufacturing Technology Center."
+150,1,BAE Systems PLC and BAE Systems are the same parent company.

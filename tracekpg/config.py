@@ -33,6 +33,9 @@ PAIRS_SAME_DOCUMENT = 30 # same type, same article: aliases with no word in comm
 PAIRS_RANDOM = 30        # same type, anywhere: easy "different" pairs
 # characters of article text shown on each side of a mention, so the labeler can tell which "Stephens" it is.
 LABEL_CONTEXT_CHARS = 60
+# the answer key evaluate.py scores against, and which column holds the 1 / 0 / ? labels (DEC-007).
+GOLD_LABELS_FILE = "data/labels/pairs_model_labels.csv"
+GOLD_LABEL_COLUMN = "model_label"
 # words too common to count as "sharing a word" (lowercase).
 PAIR_STOPWORDS = {
     "the", "of", "and", "for", "a", "an", "in", "on", "at", "to", "de",
